@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>QR Code Produit</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>Générateur de QR Code</h2>
+  <input type="text" id="productName" placeholder="Nom du produit">
+  <button id="generateBtn">Générer QR Code</button>
+
+  <div id="qrContainer">
+    <img id="qrImage" src="" alt="QR Code" style="display:none;">
+  </div>
+
+  <div id="linkRow" style="display:none;">
+    <a id="productLink" href="#" target="_blank"></a>
+    <button id="copyBtn">📋</button>
+  </div>
+
+  <div id="actions" style="display:none;">
+    <button id="exportBtn">Exporter en PNG</button>
+    <button id="visitBtn">Visiter</button>
+  </div>
+
+  <div id="toast"></div>
+  <script src="renderer.js"></script>
+</body>
+</html>

@@ -1,0 +1,152 @@
+:root {
+  /* 🌞 Light mode - Parrot OS Inspired */
+  --bg-color: #f0f8ff;                 
+  --container-bg: #e8f1fb;
+  --text-color: #0b0c10;
+  --primary-color: #008080;            
+  --primary-hover: #006666;
+  --success-color: #00ff9c;            
+  --success-hover: #00cc7a;
+  --danger-color: #ff1744;             
+  --danger-hover: #c4001d;
+  --border-color: #cfd8dc;
+  --thead-bg: #008080;
+  --thead-text: #ffffff;
+  --input-focus: #00ff9c;
+}
+
+body.dark-mode {
+  /* 🌙 Dark mode - Parrot OS Inspired */
+  --bg-color: #0e1116;
+  --container-bg: #13181f;
+  --text-color: #e0f7fa;
+  --primary-color: #00e5ff;            
+  --primary-hover: #00bcd4;
+  --success-color: #00ff9c;
+  --success-hover: #00cc7a;
+  --danger-color: #ff5252;
+  --danger-hover: #ff1744;
+  --border-color: #263238;
+  --thead-bg: #00e5ff;
+  --thead-text: #0e1116;
+  --input-focus: #00ff9c;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(145deg, #f9f9f9, #ececec);
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px;
+  /* min-height: 100vh; */
+}
+
+h2 {
+  color: #2A2A96;
+  margin-bottom: 20px;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+input[type="text"] {
+  padding: 10px 16px;
+  width: 280px;
+  max-width: 90%;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+input[type="text"]:focus {
+  border-color: #2A2A96;
+}
+
+button {
+  margin: 8px;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  background-color: #2A2A96;
+  color: white;
+  cursor: pointer;
+  font-size: 15px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+button:hover {
+  background-color: #1a1a70;
+  transform: translateY(-1px);
+}
+
+#visitBtn {
+  background-color: #F49415;
+}
+
+#visitBtn:hover {
+  background-color: #c87612;
+}
+
+#qrImage {
+  width: 200px;
+  height: 200px;
+  margin: 20px auto;
+  border: 4px solid #2A2A96;
+  border-radius: 12px;
+  background: white;
+  display: block;
+}
+
+#linkRow {
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+#productLink {
+  color: #F49415;
+  text-decoration: none;
+  font-size: 16px;
+  word-break: break-all;
+}
+
+#productLink:hover {
+  text-decoration: underline;
+}
+
+#actions {
+  margin-top: 12px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+#toast {
+  visibility: hidden;
+  min-width: 200px;
+  background-color: #333;
+  color: #fff;
+  text-align: center;
+  border-radius: 6px;
+  padding: 10px 16px;
+  position: fixed;
+  z-index: 999;
+  right: 20px;
+  top: 20px;
+  font-size: 14px;
+  opacity: 0;
+  transition: opacity 0.4s ease, visibility 0.4s ease;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+
+#toast.show {
+  visibility: visible;
+  opacity: 1;
+}
