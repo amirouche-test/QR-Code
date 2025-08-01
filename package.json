@@ -1,15 +1,14 @@
 {
   "name": "qr-code",
   "version": "1.0.0",
+  "description": "",
+  "author": "Floor And Design",
+  "license": "ISC",
   "main": "main.js",
   "scripts": {
     "start": "electron .",
-    "build": "electron-builder --publish always",
-    "icons": "electron-icon-maker --input=./icon.png --output=./assets"
+    "build": "electron-builder --publish always"
   },
-  "author": "",
-  "license": "ISC",
-  "description": "",
   "build": {
     "appId": "com.qr.code",
     "productName": "QR Code",
@@ -37,7 +36,12 @@
     "mac": {
       "icon": "icon.icns",
       "target": [
-        "dmg"
+        {
+          "target": "dmg",
+          "arch": [
+            "universal"
+          ]
+        }
       ]
     }
   },
